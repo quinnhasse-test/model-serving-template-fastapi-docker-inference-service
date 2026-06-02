@@ -1,0 +1,7 @@
+{
+  "cv_mean_auc": 0.987513,
+  "cv_std_auc": 0.012851,
+  "test_auc": 0.992725,
+  "n_train": 455,
+  "n_test": 114
+}
